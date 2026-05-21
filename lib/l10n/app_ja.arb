@@ -1,0 +1,61 @@
+{
+  "@@locale": "ja",
+  "appTitle": "シフトアラーム",
+  "notificationAlarmTitle": "アラーム",
+  "notificationChannelName": "シフトアラーム",
+  "notificationChannelDescription": "シフト勤務者向けカレンダーアラーム",
+  "patternEarly": "早番",
+  "patternNormal": "通常",
+  "patternLate": "遅番",
+  "patternOff": "休日",
+  "weekdayBulkTooltip": "曜日一括設定",
+  "weekdayBulkTitle": "曜日別に一括設定",
+  "holidayAsSunday": "祝日は日曜日と同じ扱いにする",
+  "weekdayMon": "月",
+  "weekdayTue": "火",
+  "weekdayWed": "水",
+  "weekdayThu": "木",
+  "weekdayFri": "金",
+  "weekdaySat": "土",
+  "weekdaySun": "日",
+  "weekdayLabel": "{day}曜日",
+  "@weekdayLabel": {
+    "placeholders": {
+      "day": {"type": "String"}
+    }
+  },
+  "cancel": "キャンセル",
+  "apply": "適用",
+  "notSet": "未設定",
+  "patternSet": "設定中：{label}",
+  "@patternSet": {
+    "placeholders": {
+      "label": {"type": "String"}
+    }
+  },
+  "japaneseHoliday": "日本の祝日",
+  "patternOffLabel": "OFF",
+  "settingsTitle": "設定",
+  "languageSection": "言語",
+  "languageSystem": "端末の設定に従う",
+  "languageJapanese": "日本語",
+  "languageEnglish": "English",
+  "languageKorean": "한국어",
+  "themeSection": "テーマ",
+  "themeSystem": "端末の設定に従う",
+  "themeLight": "ライト",
+  "themeDark": "ダーク",
+  "scheduleTitle": "日程表",
+  "scheduleTooltip": "日程表を開く",
+  "scheduleSheetName": "日程表",
+  "colDate": "日付",
+  "colWeekday": "曜日",
+  "colShift": "シフト",
+  "colAlarmTime": "アラーム",
+  "colHoliday": "祝日",
+  "exportMenu": "エクスポート",
+  "exportExcel": "Excel (.xlsx)",
+  "exportPdf": "PDF",
+  "exportSuccess": "ファイルを共有しました",
+  "exportFailed": "エクスポートに失敗しました"
+}
